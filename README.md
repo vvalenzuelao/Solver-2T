@@ -1,5 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36304855/README.md)
-# Solver-2T
 # Solver de Euler 2T lagrangiano 1D — Proyecto FIM4013
 
 Este código resuelve la estructura de un

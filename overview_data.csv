@@ -1,0 +1,134 @@
+,category,experiment_id,Material,Facility,E0,theta,dtheta,T,pos_dT,neg_dT,rho,pos_drho,neg_drho,ne,pos_dne,neg_dne,Z,dZ,Reanalysis?,citation
+0,laser_facilities,1,HDC,GSI,4.75,130,,< 0.2,,,3.5,,,,,,,,0,Luetgert_SciRep_2026
+1,laser_facilities,2,Be,NIF,9,75,,190,20,20,21,1.0,1.0,,,,,,0,Dornheim_NatComm_2025
+2,laser_facilities,3,HDC,GSI,4.75,135,,ambient,,,,,,,,,,,0,Hesselbach_MRE_2024
+3,laser_facilities,4,Si,GSI,4.75,135,,0.11,,,3.5,,,,,,,,0,Luetgert_MRE_2024
+4,laser_facilities,5,Be,OMEGA,8.4,"70, 95, 98",,92.5,32.5,32.5,6.7,1.0,1.0,,,,3,0.1,0,Poole_PRR_2024
+5,laser_facilities,6,Be,NIF,9,120,,101.5,32.5,32.5,9.3,1.3,1.3,,,,3.05,0.1,0,Tilo_Nature_2023
+6,laser_facilities,7,Be,NIF,9,120,,160,20,20,34,4.0,4.0,,,,3.4,0.1,0,Tilo_Nature_2024
+7,laser_facilities,8,Be,NIF,9,120,,155,15,15,22,2.0,2.0,,,,3.6,0.1,1,Tilo_Nature_2025
+8,laser_facilities,9,Be,NIF,9,120,,155,15,15,22,2.0,2.0,,,,3.6,0.1,1,Dornheim_NatComm_2025
+9,laser_facilities,10,Be,NIF,9,120,,155,15,15,22,2.0,2.0,,,,3.5,0.1,1,Dornheim_POP_2025
+10,laser_facilities,11,Be,NIF,9,120,,155,15,15,18,6.0,6.0,,,,,,1,schwalbe2025staticlineardensityresponse
+11,laser_facilities,12,Be,NIF,9,120,,155,5,5,20,2.0,2.0,,,,3.25,0.1,1,Dharma_wardana_PRE_2025
+12,laser_facilities,13,Be,NIF,9,120,,160,20,20,55,8.0,8.0,,,,3.3,0.1,0,Tilo_Nature_2023
+13,laser_facilities,14,CHCl,Shenguang II,8.95,120,,25,,,8,2.0,2.0,,,,,,0,"15-20220361,shi2025firstprinciplesanalysiswarmdense"
+14,laser_facilities,15,Graphite,Shenguang II,8.95,90,,4.4,1.2,1.2,,,,1.74e+23,1.00E+23,1.00E+23,"ZC=2, ZH=0.5",,0,Lv_POP_2019
+15,laser_facilities,16,CH foam,OMEGA,4.75,100,5.0,7,,,,,,,,,,,0,"Falk_PRL_2018,Falk_PPCF_2020"
+16,laser_facilities,17,CH foam,OMEGA,7.78,100,5.0,17.5,2.5,2.5,,,,,,,2.5,,0,"Falk_PRL_2018,Falk_PPCF_2020"
+17,laser_facilities,18,CH foam,OMEGA,7.78,100,5.0,25,5,5,,,,,,,2.2-2.9,,0,"Falk_PRL_2018,Falk_PPCF_2020"
+18,laser_facilities,19,CH foam,OMEGA,7.78,100,5.0,35,5,5,,,,,,,2.2,,0,"Falk_PRL_2018,Falk_PPCF_2020"
+19,laser_facilities,20,Be,OMEGA,9,120,,"5, Tbe=2.2",5,5,,,,,,,,,0,"Saunders_PRE_2018,Lahmann_PPCF_2023"
+20,laser_facilities,21,B,OMEGA,9,120,,"8.6, TB<3.1",2.7,3.1,solid,,,,,,,,0,"Saunders_PRE_2018,Lahmann_PPCF_2023"
+21,laser_facilities,22,CH,OMEGA,7.8,100,5.0,26,,,0.6-0.7,,,,,,,,0,Falk_PPCF_2017
+22,laser_facilities,23,Graphite,OMEGA,7.8,100,5.0,12,,,,,,,,,,,0,Falk_PPCF_2017
+23,laser_facilities,24,CH,NIF,9,84,,86,20,20,6.74,,,,,,4.92,0.15,0,Kraus_PRE_2016
+24,laser_facilities,25,RF (CHO),OMEGA,7.8,90,20.0,< 20,,,,,,,,,< 2,,0,Belancourt_RSI_2016
+25,laser_facilities,26,Deuterium,Janus,2,"35, 135",,0.15,,,0.544,0.034,0.051,,,,0.15,0.08,0,Davis_NatComm_2016
+26,laser_facilities,27,CH2,OMEGA,9,87,15.0,23,7,8,3.3,,,,,,"Zc+4, ZH=1",,0,Saunders_RSI_2016
+27,laser_facilities,28,Graphite,GSI,4.75,126,,0.78,,,3.76,,,,,,,,0,Kraus_POP_2015
+28,laser_facilities,29,Graphite,CLF,4.95,126,,1.25,,,3.3,,,,,,,,0,"Kraus_POP_2015,Helfrich_HEDP_2015"
+29,laser_facilities,30,CH,OMEGA,9,135,15.0,10.5,6.5,0,,,,1.31e+24,3.70E+23,3.70E+23,,,0,Chapman_NatComm_2015
+30,laser_facilities,31,Carbon,OMEGA,9,135,10.0,6,,,,,,8e+23,,,,,0,Fletcher_PRL_2014
+31,laser_facilities,32,Carbon,OMEGA,9,135,10.0,8,,,,,,9.5e+23,,,4,,0,Fletcher_PRL_2014
+32,laser_facilities,33,Carbon,OMEGA,9,135,10.0,8,,,,,,1.05e+24,,,4,,0,Fletcher_PRL_2014
+33,laser_facilities,34,Carbon,OMEGA,9,135,10.0,10,,,,,,1.4e+24,,,4,,0,Fletcher_PRL_2014
+34,laser_facilities,35,Carbon (foam),OMEGA,7.8,90,8.0,25,5,5,3 -3.5 solid density,,,,,,,,0,"Gamboa_POP_2014,Gamboa_HEDP_2014"
+35,laser_facilities,36,Carbon (foam),OMEGA,7.8,90,8.0,30,10,10,,,,,,,02/04/26,,0,"Gamboa_POP_2014,Gamboa_HEDP_2014"
+36,laser_facilities,37,CH,OMEGA,9,135,15.0,26,3,3,,,,2.4e+24,,,2.25,,0,KRITCHER201427
+37,laser_facilities,38,HDC,OMEGA,7.8,100,5.0,13,2,2,,,,2.6e+23,2.00E+22,2.00E+22,2.25,0.15,0,"Falk_PRL_2014,Falk_POP_2014"
+38,laser_facilities,39,Al,OMEGA,17.9,"69, 111",,10,,,8.1,,,,,,3,,0,"Ma_PRL_2013,Ma_PoP_2014, Souza_PRE_2014,Hou_PRE_2015"
+39,laser_facilities,40,Deuterium,OMEGA,2.96,90,,2.65,2.15,2.15,0.65,0.05,0.05,,,,3,,0,Falk_PRE_2013
+40,laser_facilities,41,CH,OMEGA,9,135,,6,,,,,,8e+23,,,ZC=4,,0,Fletcher_POP_2013
+41,laser_facilities,42,CH,OMEGA,9,135,,6,,,,,,9.5e+23,,,ZC=4,,0,Fletcher_POP_2013
+42,laser_facilities,43,CH,OMEGA,9,135,,8,,,,,,1.05e+24,,,ZC=4,,0,Fletcher_POP_2013
+43,laser_facilities,44,CH,OMEGA,9,135,,10,,,,,,1.4e+24,,,ZC=4,,0,Fletcher_POP_2013
+44,laser_facilities,45,B,Titan,4.95,"31, 47, 62, 67",,0.6,0.4,0.4,1.5 solid,,,4e+23,,,,,0,LePape_NJP_2013
+45,laser_facilities,46,Graphite,GSI,4.75,"105, 126",,0.7,,,3.9,0.2,0.2,,,,,,0,Kraus_PRL_2013
+46,laser_facilities,47,Fe,VULCAN,4.75,"38, 58, 90",7.0,3,1,1,12,2.0,2.0,,,,,,0,White_HEDP_2013
+47,laser_facilities,48,Ar (gas),OMEGA,6.2,79,16.0,34,14.00%,14.00%,,,,,,,,,0,Visco_PRL_2012
+48,laser_facilities,49,Be,OMEGA,9,140,10.0,25,3,3,11.7,1.9,1.9,1.8e+24,2.00E+23,2.00E+23,,,0,Fortmann_PRL_2012
+49,laser_facilities,50,Deuterium,OMEGA,2.96,87.8,,8,5,5,,,,2.2e+23,5.00E+22,5.00E+22,0.8,"0.15, 0.25",0,Regan_PRL_2012
+50,laser_facilities,51,Deuterium,Janus,2.005,45,,ambient,,,,,,,,,,,0,Davis_Instrumentation_2012
+51,laser_facilities,52,Be,OMEGA,9,140,10.0,9,2,2,5.6,0.7,0.7,8.6e+23,7.00E+22,7.00E+22,,,0,Fortmann_PRL_2012
+52,laser_facilities,53,Carbon,GSI,4.75,126,10.0,,,,3.9,0.4,0.4,,,,,,0,Kraus_HEDP_2012
+53,laser_facilities,54,C6H12,Shenguang II,4.75,90,,5,,,1,,,,,,ZC=ZH=1,,0,Hu_PST_2012
+54,laser_facilities,55,Carbon (foam),Shenguang II,4.75,66.5,,34,,,1,,,1.6e+23,,,3.2,,0,Bao_POP_2012
+55,laser_facilities,56,Be,OMEGA,9,113,,14,1.5,1.5,,,,1e+24,3.00E+23,3.00E+23,2,,0,KRITCHER2011271
+56,laser_facilities,57,Be,OMEGA,9,113,,11,3,3,,,,6e+23,2.00E+23,2.00E+23,2,,0,KRITCHER2011271
+57,laser_facilities,58,Be,OMEGA,9,135,15.0,14,3,3,,,,1.1e+24,3.00E+23,3.00E+23,2,,0,"Kritcher_PRL_2011,Kritcher_AIP_2012"
+58,laser_facilities,59,Be,OMEGA,9,135,15.0,,,,7.9,0.9,0.9,,,,,,1,Schoerner_PRE_2023
+59,laser_facilities,60,Be,OMEGA,9,135,15.0,41,5,5,,,,1.9e+24,5.00E+23,5.00E+23,2.5,,0,"Kritcher_PRL_2011,Kritcher_AIP_2012"
+60,laser_facilities,61,Be,OMEGA,9,135,15.0,28,4,4,,,,2e+23,1.50E+23,1.50E+23,2,,0,"Kritcher_PRL_2011,Kritcher_AIP_2012"
+61,laser_facilities,62,B,Jupiter,4.95,31 – 67,,0.2,,,,,,4e+23,,,,,0,Neumayer_PRL_2010
+62,laser_facilities,63,B,Titan,"4.95, 8.05","31, 63",,low,,,3.15,0.7,0.7,4e+23,18.00%,18.00%,,,0,LePape_POP_2010
+63,laser_facilities,64,Be,OMEGA,6.2,90,,13,,,,,,7.5e+23,7.00%,7.00%,,,0,"Lee_PRL_2009,Souza_PRE_2014"
+64,laser_facilities,65,Be,OMEGA,6.2,90,,15,21,14,5,8.0,4.0,,,,1.8,"0.5, 1",1,Kugland_PRE_2009
+65,laser_facilities,66,Be,OMEGA,6.2,25,,13,3,3,,,,7.5e+23,,,,,0,Kritcher_PRL_2009
+66,laser_facilities,67,Li,VULCAN,2.96,120,,2,,,2 solid,,,,,,,,0,Kugland_PRE_2009
+67,laser_facilities,68,LiH,Titan,4.51,95,,1.7,20.00%,20.00%,2.7 solid,,,1.6e+23,20.00%,20.00%,,,0,"Kritcher_Science_2008,Kritcher_POP_2009"
+68,laser_facilities,69,LiH,Titan,4.51,95,,2.2,10.00%,10.00%,3 solid,,,1.7e+23,21.00%,21.00%,,,0,"Kritcher_Science_2008,Kritcher_POP_2009"
+69,laser_facilities,70,LiH,Titan,4.51,40,10.0,< 0.4,,,,,,,,,< 0.2,,0,"Kritcher_Science_2008,Kritcher_POP_2009"
+70,laser_facilities,71,Be,OMEGA,2.96,40,,18,,,1.17,,,1.8e+23,,,2.3,,0,"DOPPNER2009182,Dopp,Johnson_PRE_2012"
+71,laser_facilities,72,Be,OMEGA,2.96,40,,19,1.5,1.5,1.8,,,,,,2.14,,1,Schoerner_PRE_2023
+72,laser_facilities,73,Li,VULCAN,2.96,"40, 60",,4.5,1.5,1.5,0.6,0.025,0.025,,,,1.35,0.1,0,GarciaSaiz2008
+73,laser_facilities,74,Carbon (foam),OMEGA,4.75,95,,70,,,,,,,,,4.6,,0,Gregori_PRL_2008
+74,laser_facilities,75,Carbon (foam),OMEGA,4.75,95,,130,,,,,,,,,5.2,,0,Gregori_PRL_2008
+75,laser_facilities,76,Carbon (foam),OMEGA,4.75,95,,60,,,,,,,,,4.6,,0,Gregori_PRL_2008
+76,laser_facilities,77,CH,OMEGA,9,"120, 90",10.0,10,,,4 solid,,,,,,,,0,Sawada_POP_2007
+77,laser_facilities,78,CH/Al/CH,LULI-2000,4.7,47,,"TAl= 0.35, TCH=0.8",,,,,,2.5e+23,,,,,0,Ravasio_PRL_2007
+78,laser_facilities,79,Be,OMEGA,2.96,"40, 60",,12,,,1.85,,,,,,,,0,"Glenzer_PRL_2007,Chapman_PRL_2011,Plagemann_PRE_2015"
+79,laser_facilities,80,Be,OMEGA,2.96,"40, 60",,14.8,2,2,,,,,,,,,1,"Dornheim_T_2022,Dornheim_T2_2022"
+80,laser_facilities,81,Hydrocarbon,OMEGA,9,120,5.0,280,,,,,,,,,,,0,Gregori_JQuantSpec_2006
+81,laser_facilities,82,Hydrocarbon,OMEGA,9,120,5.0,260,,,,,,,,,,,0,Gregori_JQuantSpec_2006
+82,laser_facilities,83,Hydrocarbon,OMEGA,9,120,5.0,220,,,,,,,,,,,0,Gregori_JQuantSpec_2006
+83,laser_facilities,84,Hydrocarbon,OMEGA,9,120,5.0,200,,,,,,,,,,,0,Gregori_JQuantSpec_2006
+84,laser_facilities,85,LiH,Janus,2.79,,,30,10,10,,,,,,,,,0,Gregori_JQuantSpec_2006
+85,laser_facilities,86,C,OMEGA,4.75,130,5.0,52,20.00%,20.00%,0.72,,,,,,4.25,,0,Gregori_POP_2004
+86,laser_facilities,87,C,OMEGA,4.75,130,5.0,< 5,,,0.72,,,,,,0.26,20.00%,0,Gregori_POP_2004
+87,laser_facilities,88,Be,OMEGA,4.75,125,,53,,,1.85,,,,,,,,0,"Glenzer_PRL_2003,Glenzer_POP_2003"
+88,laser_facilities,89,LiH,VULCAN,4.75,160,,2.5,2.5,2.5,,,,1.8e+23,6.00E+22,6.00E+22,3.2,"0.15, 0.25",0,Gregori_AIP_2002
+89,pulsed_power_facilities,1,Graphite,Nevada,4.75,100,17.0,2,1.9,1.9,0.6,0.5,0.5,,,,,,0,Valenzuela_SciRep_2018
+90,pulsed_power_facilities,2,CH2 (foam),Z-machine,6.2,"90, 30",8.0,4.3,,,0.52,,,,,,,,0,AO201626
+91,pulsed_power_facilities,3,CH2 (foam),Z-machine,6.2,"90, 30",,,,,0.4,,,,,,,,0,Harding_RSI_2015
+92,pulsed_power_facilities,4,plastic (foam),Z-machine,6.2,90,,ambient,,,0.24,,,,,,,,0,Golovkin_HEDP_2013
+93,XFEL_facilities,1,Cu,EuXFEL,8.75-9.9,"35, 170",,10-150,,,,,,,,,,,0,Smid_SciRep_2026
+94,XFEL_facilities,2,Al,EuXFEL,8.307,"10, 14, 18, 32",,0.06,,,3.75-4.5,,,,,,,,0,bespalov2026experimentalevidencebreakdownuniformelectrongas
+95,XFEL_facilities,3,HDC,LCLS,8.16,"17, 170",,61,27.0,19.0,,,,,,,,,0,Martin_POP_2025
+96,XFEL_facilities,4,HDC,LCLS,8.16,170,,85,13.0,13.0,,,,,,,,,0,bohme2026correlationfunctionmetrologywarm
+97,XFEL_facilities,5,TMPTA,LCLS,8.2,166,,< 0.6,,,,,,,,,,,0,Heaton_PRR_2025
+98,XFEL_facilities,6,HDC,EuXFEL,6,18,,ambient,,,,,,,,,,,0,Ranjan_POP_2023
+99,XFEL_facilities,7,Graphite,LCLS,5.9,29,,0.43,,,2.21,,,,,,,,0,Bellenbaum_APL_2025
+100,XFEL_facilities,8,HDC,EuXFEL,6,155,,21.7,,,,,,,,,,,0,"Voigt_POP_2021,Dornheim_SciRep_2024"
+101,XFEL_facilities,9,Polystyrene,LCLS,8.18,"17, 124",,0.43,,,,,,,,,,,0,Frydrych_NatComm_2020
+102,XFEL_facilities,10,Graphite,LCLS,5.9,160,,21.7,,,2.21,,,,,,,,0,kraus_xrts
+103,XFEL_facilities,11,Graphite,LCLS,5.9,160,,18,2.0,2.0,,,,,,,,,0,"Dornheim_T_2022,Dornheim_T2_2022,Bellenbaum_APL_2025"
+104,XFEL_facilities,12,Graphite,LCLS,5.9,160,,16.6,,,,,,,,,,,0,bohme2023evidencefreeboundtransitionswarm
+105,XFEL_facilities,13,Al,LCLS,7.2,"10, 36",4.0,0.25-0.37,,,1.3 solid,,,,,,,,0,"Preston_APL_2019,Ramakrishna_PRB_2021"
+106,XFEL_facilities,14,Graphite,LCLS,"4.5, 6.0",129,,0.45-0.8,,,3.9-4.23,,,,,,,,0,Helfrich_HEDP_2019
+107,XFEL_facilities,15,Polystyrene,LCLS,8.2,"17, 123",,ambient,,,ambient,,,,,,,,0,Kraus_POP_2018
+108,XFEL_facilities,16,Al,LCLS,7.98,18,,0.3,,,solid,,,,,,,,0,"Witte_PRL_2017,Ramakrishna_PRB_2021"
+109,XFEL_facilities,17,HDC,LCLS,8,"5-30, 60",,4,1.0,1.0,,,,2e+23,,,,,0,Lu_Spec_2017
+110,XFEL_facilities,18,HDC,LCLS,8,"5-30, 60",,0.2,0.1,0.1,4 – 6.5,,,,,,,,0,Gamboa_POP_2015
+111,XFEL_facilities,19,Graphite,LCLS,5.9,161,,ambient,,,,,,,,,,,0,Kraus_POP_2015
+112,XFEL_facilities,20,Al,LCLS,8,"13, 130",,1.75,0.5,0.5,6.3,,,,,,,,0,Fletcher2015
+113,XFEL_facilities,21,Al,LCLS,8,"5-30, 60",,6,0.5,0.5,solid,,,,,,,,0,Sperling_PRL_2015
+114,XFEL_facilities,22,Al,LCLS,8,"5-30, 60",,<2,,,solid,,,,,,,,0,Mo_PRL_2018
+115,XFEL_facilities,23,Al,LCLS,8,"5-30, 60",,6.5,0.5,0.5,,,,,,,,,0,Dornheim_T_2022
+116,XFEL_facilities,24,Al,LCLS,8,"13, 130",,low,,,2.7,,,,,,3.0,,0,Fletcher_RSI_2014
+117,XFEL_facilities,25,H (jet),FLASH,0.092,90,,14,3.5,3.5,,,,2.6e+20,2e+19,2e+19,,,0,Toleikis_2010
+118,XFEL_facilities,26,H (jet),FLASH,0.092,90,,"1 -2, Ti: 0.3-0.4",,,0.08,,,,,,,,0,Zastrau
+119,XFEL_facilities,27,H (jet),FLASH,0.0918,90,,13,,,,,,2.8e+20,,,,,0,"Faustlin_PRL_2010,Chapman_PRL_2011"
+120,XFEL_with_DCA,1,Al,EuXFEL,7.703,25.6,1.4,ambient,,,,,,,,,,,0,gawne2025orientationaleffectslowpair
+121,XFEL_with_DCA,2,Ag,LCLS,7.4919,167-173,,1.6,,,,,,,,,,,0,White_Nature_2025
+122,XFEL_with_DCA,3,Si,EuXFEL,7.703,"3.6, 8., 13.6, 18.6, 25.6",,ambient,,,,,,,,,,,0,Gawne_ElectronicStructure_2025
+123,XFEL_with_DCA,4,Al,EuXFEL,7.703,"3.6, 8., 13.6, 18.6, 25.6",,ambient,,,,,,,,,,,0,Gawne_PRB_2024
+124,XFEL_with_DCA,5,Methane,LCLS,7.492,"47, 10, 20, 30",,0.3,0.1,0.1,0.8,0.1,0.1,,,,,,0,White_PRR_2024
+125,XFEL_with_DCA,6,HDC,EuXFEL,7.492,"8, 12",1.0,ambient,,,,,,,,,,,0,Descamps_SciReports_2020
+126,synchrotron_facilities,1,Be,APS,9.89,54 – 171,,ambient,,,,,,,,,,,0,"Mattern_PRB_2012,Souza_PRE_2014"
+127,synchrotron_facilities,2,H,Diamond Light Source,19.952,32.2,1.1,ambient,,,,,,,,,,,0,Falk_JphysConf_2010
+128,synchrotron_facilities,3,Si,"DORIS, HASY-LAB",7.99,10.7-68.5,,ambient,,,,,,,,,,,0,Sturm_IXSS_1992
+129,synchrotron_facilities,4,Si,"ID16, ESRF",7.9-8.0,7.3-68.5,,ambient,,,,,,,,,,,0,Weissker_Lifetime_TDDFT
+130,synchrotron_facilities,5,Al,"HARWI, HASY-LAB",13.7,"10.3, 41.0",,300-1100 K,,,,,,,,,,,0,Sternemann_Heated_Al
+131,synchrotron_facilities,6,Si,"HARWI, HASY-LAB",13.7,5.8 – 32.6,,ambient,,,,,,,,,,,0,Schuelke_Si
+132,synchrotron_facilities,7,Si,"HARWI, HASY-LAB",13.7,5.8 – 32.6,,ambient,,,,,,,,,,,1,Weissker_Lifetime_TDDFT
